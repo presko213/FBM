@@ -1,0 +1,177 @@
+:root {
+    --primary: #0d6efd;
+    --dark: #212529;
+    --light: #a1c4e7;
+}
+
+/* РЕСПОНСИВЕН ОСНОВЕН ТЕКСТ */
+body {
+    font-size: 1.1vw;
+    background-color: var(--light);
+    padding-bottom: 6%;
+}
+
+@media (max-width: 992px) {
+    body {
+        font-size: 3.8vw;
+    }
+}
+
+/* HEADER */
+.site-header {
+    background-color: var(--primary);
+    color: rgb(130, 174, 255);
+    text-align: center;
+    padding: 3% 0;
+}
+
+.site-header h1 {
+    font-size: 3vw;
+    font-weight: 700;
+    color: #111;
+}
+
+.site-header p {
+    font-size: 1.5vw;
+}
+
+/* NAVBAR */
+.navbar-brand {
+    font-size: 2vw;
+}
+
+.nav-link {
+    font-size: 1.4vw;
+}
+
+/* ЗАГЛАВИЯ */
+.section-title {
+    font-size: 2.5vw;
+    color: var(--primary);
+    margin-bottom: 3%;
+    text-align: center;
+}
+
+/* ОБЩИ СЕКЦИИ */
+.section {
+    padding: 4% 0;
+}
+
+/* FOOTER */
+.site-footer {
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 1.5% 0;
+    font-size: 1.2vw;
+   bottom: auto;
+   
+}
+
+/* ОБЩИ ЕЛЕМЕНТИ */
+img {
+    border-radius: 14px;
+}
+
+.card {
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: system-ui, sans-serif;
+}
+
+.page-wrapper {
+    flex: 1;
+}
+
+/* HEADER */
+.site-header {
+    text-align: center;
+    padding: 30px 15px;
+    background: #f5f5f5;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    height: 70vh;
+    background: url("../images/hero.jpg") center / cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    z-index: 1;
+    padding: 20px;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+}
+
+/* SECTION */
+.section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* FOOTER */
+.site-footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+.hero-img {
+    height: 85vh;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 20px 30px;
+    border-radius: 12px;
+}
+
+.carousel-caption h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.carousel-caption p {
+    font-size: 1.2rem;
+}

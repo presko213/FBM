@@ -1,0 +1,30 @@
+.hero-section {
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    background: rgb(255, 255, 255);
+    padding: 3%;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+.hero-text h2 {
+    font-size: 3vw;
+}
+
+.hero-text p {
+    font-size: 1.6vw;
+}
+
+.list-group{
+background-color: aqua;
+}
+

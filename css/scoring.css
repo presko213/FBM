@@ -1,0 +1,15 @@
+table {
+    font-size: 1.3vw;
+}
+
+thead th {
+    font-size: 1.4vw;
+}
+
+tbody td {
+    font-weight: 500;
+}
+
+tbody tr:hover {
+    background-color: rgba(13, 110, 253, 0.08);
+}
